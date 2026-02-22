@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>searh</title>
+    <link rel="stylesheet" href="../src/output.css" />
+  </head>
+  <body>
+    <header class="">
+      <div class="flex justify-between w-325 m-auto items-center h-20">
+        <img class="w-37.5" src="../img/logo.png" alt="logo" />
+        <div class="">
+          <a class="p-4" href="">Home</a>
+          <a class="p-4" href="">Travel</a>
+          <a class="p-4" href="">page</a>
+          <a class="p-4" href="">Shop</a>
+          <a class="p-4" href="">Blog</a>
+          <a class="p-4" href="">Contact us</a>
+        </div>
+        <div>
+          <i class="fa-solid fa-align-justify pe-4"></i>
+          <button
+            class="bg-blue-500 rounded-md w-20 h-10 text-white font-bold z-4"
+          >
+            Search
+          </button>
+        </div>
+      </div>
+      <nav
+        class="bg-[url('../img/search.jpg')] bg-cover bg-center h-125 relative"
+      >
+        <div
+          class="absolute h-125 w-full inset-0 bg-gradient-to-r from-white/5 to-black/40 z-6"
+        ></div>
+
+        <h3
+          class="text-center items-center h-125 text-white font-bold text-4xl grid placeholder:center relative z-10"
+        >
+          Our Packages
+        </h3>
+      </nav>
+    </header>
+    <main class="w-250 m-auto mt-10">
+      <section class="flex">
+        <div class="w-100">
+          <div class="w-[320px] bg-white p-6 space-y-6">
+            <!-- Destination -->
+            <div>
+              <h3 class="font-semibold text-blue-900 mb-2">
+                Select your destination :
+              </h3>
+              <select class="w-full border rounded-lg p-2">
+                <option>All Destinations</option>
+                <option>Asia</option>
+                <option>Europe</option>
+                <option>America</option>
+              </select>
+            </div>
+
+            <div>
+              <h3 class="font-semibold text-blue-900 mb-2">
+                Select your date :
+              </h3>
+              <input type="date" class="w-full border rounded-lg p-2" />
+            </div>
+
+            <div>
+              <h3 class="font-semibold text-blue-900 mb-3">Typologies :</h3>
+              <div class="grid grid-cols-2 gap-2 text-sm">
+                <label
+                  ><input type="checkbox" class="mr-2" />Sports
+                  Activities</label
+                >
+                <label
+                  ><input type="checkbox" class="mr-2" />Family-Friendly</label
+                >
+                <label
+                  ><input type="checkbox" class="mr-2" />Heritage Tours</label
+                >
+                <label><input type="checkbox" class="mr-2" />Road Trips</label>
+                <label
+                  ><input type="checkbox" class="mr-2" />Budget Travel</label
+                >
+                <label
+                  ><input type="checkbox" class="mr-2" />Culinary Tourism</label
+                >
+                <label><input type="checkbox" class="mr-2" />Eco-tourism</label>
+                <label
+                  ><input type="checkbox" class="mr-2" />Adventure Travel</label
+                >
+                <label
+                  ><input type="checkbox" class="mr-2" />Beach Holidays</label
+                >
+                <label
+                  ><input type="checkbox" class="mr-2" />Cultural Tours</label
+                >
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-semibold text-blue-900 mb-2">Max Price :</h3>
+              <input
+                type="range"
+                min="0"
+                max="5000"
+                value="5000"
+                class="w-full"
+              />
+              <div class="text-right text-sm">$ 5000</div>
+              <label class="text-sm flex items-center mt-2">
+                <input type="checkbox" class="mr-2" />See only promotions
+              </label>
+            </div>
+
+            <div>
+              <h3 class="font-semibold text-blue-900 mb-3">Durations :</h3>
+              <div class="grid grid-cols-2 gap-2 text-sm">
+                <label><input type="checkbox" class="mr-2" />1 Week</label>
+                <label><input type="checkbox" class="mr-2" />10 Days</label>
+                <label><input type="checkbox" class="mr-2" />15 Days</label>
+                <label><input type="checkbox" class="mr-2" />5 Days</label>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-semibold text-blue-900 mb-3">Difficulty :</h3>
+              <div class="grid grid-cols-2 gap-2 text-sm">
+                <label><input type="checkbox" class="mr-2" />Challenging</label>
+                <label><input type="checkbox" class="mr-2" />Difficult</label>
+                <label><input type="checkbox" class="mr-2" />Easy</label>
+                <label><input type="checkbox" class="mr-2" />Medium</label>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-semibold text-blue-900 mb-3">Min Age :</h3>
+              <div class="grid grid-cols-2 gap-2 text-sm">
+                <label><input type="checkbox" class="mr-2" />0</label>
+                <label><input type="checkbox" class="mr-2" />16</label>
+                <label><input type="checkbox" class="mr-2" />18</label>
+                <label><input type="checkbox" class="mr-2" />5</label>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="w-150">
+          <div class="w-80 shadow-lg bg-white relative z-2 inline-block">
+            <img class="w-80 rounded-t-lg" src="../img/main.jpg" alt="" />
+            <div
+              class="w-[80%] shadow-2xl m-auto h-10 rounded-sm mt-10 relative z-4"
+            ></div>
+            <div class="w-[90%] m-auto">
+              <h3 class="font-bold text-xl">Malibu</h3>
+              <div>
+                <p>California</p>
+              </div>
+              <hr />
+              <p>
+                This tour is a breathtaking experience that took us along the
+                stunning coastline of Southern California.
+              </p>
+              <hr />
+              <div class="flex justify-between mt-4">
+                <button class="w-30 h-8 px-4 bg-blue-500 rounded-sm text-white">
+                  Details
+                </button>
+                <div>
+                  <p>Form</p>
+                  <span>$1000</span>
+                  <del>$1023</del>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="w-80 shadow-lg bg-white relative z-2 inline-block mt-10">
+            <img class="w-80 rounded-t-lg" src="../img/sub4.jpg" alt="" />
+            <div
+              class="w-[80%] shadow-2xl m-auto h-10 rounded-sm mt-10 relative z-4"
+            ></div>
+            <div class="w-[90%] m-auto">
+              <h3 class="font-bold text-xl">Malibu</h3>
+              <div>
+                <p>California</p>
+              </div>
+              <hr />
+              <p>
+                This tour is a breathtaking experience that took us along the
+                stunning coastline of Southern California.
+              </p>
+              <hr />
+              <div class="flex justify-between mt-4">
+                <button class="w-30 h-8 px-4 bg-blue-500 rounded-sm text-white">
+                  Details
+                </button>
+                <div>
+                  <p>Form</p>
+                  <span>$1000</span>
+                  <del>$1023</del>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="w-80 shadow-lg bg-white relative z-2">
+            <img class="w-80 rounded-t-lg" src="../img/sub1.jpg" alt="" />
+            <div
+              class="w-[80%] shadow-2xl m-auto h-10 rounded-sm mt-10 relative z-4"
+            ></div>
+            <div class="w-[90%] m-auto">
+              <h3 class="font-bold text-xl">Malibu</h3>
+              <div>
+                <p>California</p>
+              </div>
+              <hr />
+              <p>
+                This tour is a breathtaking experience that took us along the
+                stunning coastline of Southern California.
+              </p>
+              <hr />
+              <div class="flex justify-between mt-4">
+                <button class="w-30 h-8 px-4 bg-blue-500 rounded-sm text-white">
+                  Details
+                </button>
+                <div>
+                  <p>Form</p>
+                  <span>$1000</span>
+                  <del>$1023</del>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="w-80 shadow-lg bg-white relative z-2 mt-10">
+            <img class="w-80 rounded-t-lg" src="../img/sub3.jpg" alt="" />
+            <div
+              class="w-[80%] shadow-2xl m-auto h-10 rounded-sm mt-10 relative z-4"
+            ></div>
+            <div class="w-[90%] m-auto">
+              <h3 class="font-bold text-xl">Malibu</h3>
+              <div>
+                <p>California</p>
+              </div>
+              <hr />
+              <p>
+                This tour is a breathtaking experience that took us along the
+                stunning coastline of Southern California.
+              </p>
+              <hr />
+              <div class="flex justify-between mt-4">
+                <button class="w-30 h-8 px-4 bg-blue-500 rounded-sm text-white">
+                  Details
+                </button>
+                <div>
+                  <p>Form</p>
+                  <span>$1000</span>
+                  <del>$1023</del>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div
+        class="w-full m-auto bg-[url('../img/s2_pic2.jpg')] bg-cover object-cover z-50 bg-center h-65 relative mt-20"
+      >
+        <div
+          class="absolute w-full inset-0 bg-gradient-to-r from-white/10 to-black/70 z-6"
+        ></div>
+        <div class="flex w-250 m-auto items-center h-full">
+          <h3 class="font-bold text-3xl text-white relative z-10">
+            Travel beyond your imagination, with our Travel Agency!
+          </h3>
+          <div class="relative z-10 w-200">
+            <h2 class="text-white font-bold">Address</h2>
+            <p class="text-white">1080 Brickell Ave</p>
+            <p class="text-white">Miami - Florida</p>
+            <p class="text-white">U.S of America</p>
+            <i class="fa-brands fa-facebook text-white px-2"></i>
+            <i class="fa-brands fa-twitter text-white px-2"></i>
+            <i class="fa-brands fa-youtube text-white"></i>
+          </div>
+          <div class="w-150 relative z-10">
+            <h3 class="font-bold text-white py-4">Contact</h3>
+            <button class="w-60 h-8 px-4 bg-blue-500 rounded-sm text-white">
+              info@travel.com
+            </button>
+            <p class="text-white py-4">+01 483 593 284</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
